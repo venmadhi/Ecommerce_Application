@@ -1,0 +1,81 @@
+.permissions-page {
+  max-width: 1000px;
+}
+
+.permissions-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.role-desc-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  border-left-width: 4px;
+}
+
+.role-border-guest {
+  border-left-color: var(--role-guest);
+}
+
+.role-border-customer {
+  border-left-color: var(--role-customer);
+}
+
+.role-border-manager {
+  border-left-color: var(--role-manager);
+}
+
+.role-border-admin {
+  border-left-color: var(--role-admin);
+}
+
+.role-card-desc {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.perm-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.perm-label {
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.perm-desc {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+/* Matrix indicators */
+.matrix-indicator {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.indicator-allowed {
+  background: rgba(34, 197, 94, 0.15);
+  color: var(--success);
+}
+
+.indicator-denied {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--text-dim);
+}
+
+.matrix-table th, 
+.matrix-table td {
+  vertical-align: middle;
+}

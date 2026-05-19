@@ -1,0 +1,6 @@
+.orders-page { max-width: 1100px; }
+.orders-filters { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; flex-wrap: wrap; }
+.orders-total { margin-left: auto; font-size: 0.875rem; color: var(--text-muted); }
+.orders-total strong { color: var(--text); }
+.order-id { background: rgba(255,255,255,0.07); padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.8rem; }
+.badge-customer { background: rgba(59,130,246,0.2); color: #60a5fa; }

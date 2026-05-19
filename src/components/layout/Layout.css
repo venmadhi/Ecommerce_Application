@@ -1,0 +1,11 @@
+.app-shell {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.main-content {
+  margin-left: var(--sidebar-w);
+  padding-top: var(--topbar-h);
+  min-height: 100vh;
+  padding: calc(var(--topbar-h) + 1.75rem) 2rem 3rem;
+}

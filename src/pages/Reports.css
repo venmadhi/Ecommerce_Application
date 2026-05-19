@@ -1,0 +1,42 @@
+.reports-page { max-width: 1100px; }
+.reports-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+@media(max-width:800px) { .reports-grid { grid-template-columns: 1fr; } }
+
+.chart-card { }
+.chart-title { font-size: 1rem; font-weight: 700; margin-bottom: 1.25rem; }
+
+/* Bar chart */
+.bar-chart { display: flex; align-items: flex-end; gap: 0.6rem; height: 160px; padding-top: 1.5rem; }
+.bar-group { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; flex: 1; position: relative; height: 100%; justify-content: flex-end; }
+.bar { width: 100%; border-radius: 6px 6px 0 0; background: linear-gradient(180deg, #6366f1, #4338ca); min-height: 4px; transition: all 0.3s; }
+.bar-group:hover .bar { background: linear-gradient(180deg, #818cf8, #6366f1); }
+.bar-label { font-size: 0.72rem; color: var(--text-muted); }
+.bar-tooltip { position: absolute; top: -1.4rem; font-size: 0.68rem; color: var(--text-muted); white-space: nowrap; }
+
+/* Top products */
+.top-products { display: flex; flex-direction: column; gap: 0.9rem; }
+.top-product-row { display: flex; align-items: center; gap: 0.65rem; }
+.top-rank { font-size: 0.8rem; font-weight: 800; color: var(--text-dim); width: 20px; }
+.top-info { flex: 1; }
+.top-name-row { display: flex; justify-content: space-between; margin-bottom: 0.25rem; }
+.top-name { font-size: 0.82rem; font-weight: 600; }
+.top-rev { font-size: 0.82rem; font-weight: 700; color: #fb923c; }
+.top-bar-bg { height: 5px; background: rgba(255,255,255,0.07); border-radius: 3px; }
+.top-bar-fill { height: 100%; background: linear-gradient(90deg,#6366f1,#a855f7); border-radius: 3px; transition: width 0.4s; }
+.top-units { font-size: 0.75rem; color: var(--text-muted); width: 46px; text-align: right; }
+
+/* Status breakdown */
+.status-breakdown { display: flex; flex-direction: column; gap: 0.8rem; }
+.status-row { display: flex; align-items: center; gap: 0.65rem; }
+.status-name { font-size: 0.8rem; font-weight: 600; width: 90px; }
+.status-bar-bg { flex: 1; height: 8px; background: rgba(255,255,255,0.07); border-radius: 4px; }
+.status-bar-fill { height: 100%; border-radius: 4px; transition: width 0.4s; }
+.status-pct { font-size: 0.75rem; color: var(--text-muted); width: 56px; text-align: right; }
+
+/* Orders chart */
+.orders-chart { display: flex; flex-direction: column; gap: 0.7rem; }
+.orders-row { display: flex; align-items: center; gap: 0.65rem; }
+.orders-month { font-size: 0.8rem; color: var(--text-muted); width: 30px; }
+.orders-bar-bg { flex: 1; height: 8px; background: rgba(255,255,255,0.07); border-radius: 4px; }
+.orders-bar-fill { height: 100%; background: linear-gradient(90deg,#0ea5e9,#06b6d4); border-radius: 4px; transition: width 0.4s; }
+.orders-count { font-size: 0.78rem; font-weight: 700; width: 28px; text-align: right; }

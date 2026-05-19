@@ -1,0 +1,67 @@
+/* Role banner */
+.role-banner {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  flex-wrap: wrap; gap: 1rem;
+  padding: 1rem 1.25rem; border-radius: 12px;
+  border: 1px solid; margin-bottom: 1.75rem;
+}
+.role-banner-guest    { background: rgba(100,116,139,0.1); border-color: rgba(100,116,139,0.3); }
+.role-banner-customer { background: rgba(59,130,246,0.1);  border-color: rgba(59,130,246,0.3); }
+.role-banner-manager  { background: rgba(249,115,22,0.1);  border-color: rgba(249,115,22,0.3); }
+.role-banner-admin    { background: rgba(168,85,247,0.1);  border-color: rgba(168,85,247,0.3); }
+
+.role-banner-left { display: flex; align-items: center; gap: 0.85rem; }
+.role-banner-icon { font-size: 2rem; }
+.role-banner-name { font-weight: 700; font-size: 1rem; }
+.role-banner-badge { font-weight: 500; color: var(--text-muted); }
+.role-banner-desc { color: var(--text-muted); font-size: 0.83rem; margin-top: 0.15rem; }
+
+.role-banner-perms { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+
+/* Header */
+.browse-header { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; }
+.browse-filters { display: flex; gap: 0.6rem; }
+.browse-search { width: 220px; }
+
+/* Product grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+
+.product-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.product-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.4); }
+
+.product-card-header {
+  height: 140px; display: flex; align-items: center;
+  justify-content: center; position: relative;
+}
+.product-emoji { font-size: 3.5rem; }
+.low-stock-badge {
+  position: absolute; top: 8px; right: 8px;
+  background: rgba(239,68,68,0.85); color: white;
+  font-size: 0.68rem; font-weight: 700;
+  padding: 0.2rem 0.5rem; border-radius: 5px; letter-spacing: 0.04em;
+}
+
+.product-card-body { padding: 1rem; }
+.product-category { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; color: var(--text-dim); margin-bottom: 0.3rem; }
+.product-name { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+.product-price { font-size: 1.25rem; font-weight: 800; color: #fb923c; margin-bottom: 0.35rem; }
+
+.product-stock { display: flex; align-items: center; gap: 0.4rem; font-size: 0.78rem; margin-bottom: 0.85rem; }
+.stock-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+.stock-ok  .stock-dot { background: var(--success); }
+.stock-low .stock-dot { background: var(--danger); }
+.stock-ok  { color: var(--success); }
+.stock-low { color: var(--danger); }
+
+.product-btn { width: 100%; justify-content: center; }
+.btn-locked { background: rgba(255,255,255,0.06); color: var(--text-dim); border: 1px solid var(--border); }

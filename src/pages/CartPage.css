@@ -1,0 +1,38 @@
+.cart-empty {
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  min-height:55vh;gap:1rem;text-align:center;
+}
+.cart-empty-icon{font-size:4rem;}
+.cart-empty h2{font-size:1.6rem;font-weight:800;}
+.cart-empty p{color:var(--text-muted);}
+
+.cart-page{max-width:1000px;}
+.cart-layout{display:grid;grid-template-columns:1fr 320px;gap:1.5rem;align-items:start;}
+@media(max-width:780px){.cart-layout{grid-template-columns:1fr;}}
+
+.cart-items{display:flex;flex-direction:column;gap:0.75rem;}
+.cart-item{display:flex;align-items:center;gap:1rem;padding:1rem;}
+.cart-item-thumb{width:56px;height:56px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.75rem;flex-shrink:0;}
+.cart-item-info{flex:1;}
+.cart-item-name{font-weight:700;font-size:0.9rem;}
+.cart-item-price{color:var(--text-muted);font-size:0.8rem;margin-top:0.15rem;}
+.cart-item-total{font-weight:800;color:#fb923c;font-size:1rem;white-space:nowrap;}
+.remove-btn{background:none;border:none;font-size:1rem;cursor:pointer;color:var(--text-dim);transition:color 0.2s;padding:0.25rem;}
+.remove-btn:hover{color:#f87171;}
+
+.qty-control{display:flex;align-items:center;gap:0.4rem;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:8px;padding:0.2rem 0.3rem;}
+.qty-btn{width:26px;height:26px;border-radius:6px;font-size:1rem;font-weight:700;color:var(--text);background:none;border:none;cursor:pointer;transition:background 0.15s;}
+.qty-btn:hover{background:rgba(255,255,255,0.1);}
+.qty-val{min-width:22px;text-align:center;font-weight:700;}
+.clear-btn{margin-top:0.25rem;color:var(--text-dim);}
+.clear-btn:hover{color:#f87171;}
+
+.order-summary{position:sticky;top:calc(var(--topbar-h)+1rem);display:flex;flex-direction:column;gap:0.85rem;}
+.summary-title{font-size:1.1rem;font-weight:800;}
+.summary-row{display:flex;justify-content:space-between;font-size:0.9rem;color:var(--text-muted);}
+.summary-total{font-size:1.1rem;font-weight:800;color:var(--text);}
+.summary-divider{height:1px;background:var(--border);}
+.free-hint{font-size:0.78rem;color:#06b6d4;background:rgba(6,182,212,0.1);padding:0.4rem 0.6rem;border-radius:6px;}
+.checkout-btn{width:100%;justify-content:center;font-size:0.9rem;padding:0.7rem;}
+.continue-link{font-size:0.82rem;color:var(--text-muted);text-align:center;}
+.continue-link:hover{color:var(--brand);}

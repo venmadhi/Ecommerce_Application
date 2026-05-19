@@ -1,0 +1,13 @@
+.users-page { max-width: 1000px; }
+.users-toolbar { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+.user-cell { display: flex; align-items: center; gap: 0.65rem; }
+.user-av { width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.9rem; flex-shrink: 0; }
+.av-guest    { background: rgba(100,116,139,0.25); color: #94a3b8; }
+.av-customer { background: rgba(59,130,246,0.25);  color: #60a5fa; }
+.av-manager  { background: rgba(249,115,22,0.25);  color: #fb923c; }
+.av-admin    { background: rgba(168,85,247,0.25);  color: #c084fc; }
+.role-color-guest    { color: #94a3b8; }
+.role-color-customer { color: #60a5fa; }
+.role-color-manager  { color: #fb923c; }
+.role-color-admin    { color: #c084fc; }
+.role-select { font-size: 0.8rem; padding: 0.3rem 0.6rem; }

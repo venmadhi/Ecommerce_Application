@@ -1,0 +1,73 @@
+.topbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+  height: var(--topbar-h);
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center;
+  padding: 0 1.25rem 0 1.5rem;
+  gap: 1.5rem;
+}
+
+/* Brand */
+.topbar-brand {
+  font-size: 1.1rem; font-weight: 900;
+  letter-spacing: 0.05em;
+  background: linear-gradient(135deg, #e8473f, #ff6b6b);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  white-space: nowrap; flex-shrink: 0;
+  width: var(--sidebar-w);
+}
+
+/* Role switcher */
+.role-switcher {
+  display: flex; align-items: center; gap: 0.4rem; flex: 1;
+}
+.role-switcher-label {
+  font-size: 0.75rem; color: var(--text-dim);
+  font-weight: 500; margin-right: 0.25rem; white-space: nowrap;
+}
+
+.role-pill {
+  display: flex; align-items: center; gap: 0.3rem;
+  padding: 0.3rem 0.75rem; border-radius: 999px;
+  font-size: 0.8rem; font-weight: 600;
+  border: 1px solid transparent;
+  transition: all 0.2s; cursor: pointer;
+  background: rgba(255,255,255,0.05);
+  color: var(--text-muted);
+}
+.role-pill:hover { background: rgba(255,255,255,0.1); color: var(--text); }
+
+.role-pill-icon { font-size: 0.85rem; }
+
+.role-pill-guest.active    { background: rgba(100,116,139,0.2); border-color: #64748b; color: #94a3b8; }
+.role-pill-customer.active { background: rgba(59,130,246,0.2);  border-color: #3b82f6; color: #60a5fa; }
+.role-pill-manager.active  { background: rgba(249,115,22,0.2);  border-color: #f97316; color: #fb923c; }
+.role-pill-admin.active    { background: rgba(168,85,247,0.2);  border-color: #a855f7; color: #c084fc; }
+
+/* User */
+.topbar-user {
+  display: flex; align-items: center; gap: 0.65rem;
+  margin-left: auto; flex-shrink: 0;
+}
+
+.user-avatar {
+  width: 34px; height: 34px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem; flex-shrink: 0;
+}
+.avatar-guest    { background: rgba(100,116,139,0.25); border: 2px solid #64748b; }
+.avatar-customer { background: rgba(59,130,246,0.25);  border: 2px solid #3b82f6; }
+.avatar-manager  { background: rgba(249,115,22,0.25);  border: 2px solid #f97316; }
+.avatar-admin    { background: rgba(168,85,247,0.25);  border: 2px solid #a855f7; }
+
+.user-info { display: flex; flex-direction: column; }
+.user-name { font-size: 0.82rem; font-weight: 600; line-height: 1.2; }
+.user-role-tag {
+  font-size: 0.68rem; font-weight: 700;
+  letter-spacing: 0.05em; text-transform: lowercase;
+}
+.role-tag-guest    { color: #94a3b8; }
+.role-tag-customer { color: #60a5fa; }
+.role-tag-manager  { color: #fb923c; }
+.role-tag-admin    { color: #c084fc; }

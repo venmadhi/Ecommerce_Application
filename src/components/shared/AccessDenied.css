@@ -1,0 +1,10 @@
+.access-denied {
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  min-height: 60vh; text-align: center; gap: 1rem;
+}
+.denied-icon { font-size: 4rem; line-height: 1; }
+.denied-title { font-size: 1.75rem; font-weight: 800; }
+.denied-desc { color: var(--text-muted); max-width: 380px; line-height: 1.7; }
+.denied-desc strong { color: var(--text); }
+.denied-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center; margin-top: 0.5rem; }
